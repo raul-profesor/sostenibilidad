@@ -23,6 +23,11 @@ nav = [
     ]},
     {Unidad6 = [
         "Resumen_extenso_UD6.md",
+    ]},
+     {Unidad7 = [
+        "plan/01_Que_debe_contener_un_plan.md",
+        "plan/02_Caso_TiendaRapida.md",
+        "plan/03_Ejemplo_Plan_Sostenibilidad.md",
     ]}
 ]
 
@@ -92,6 +97,8 @@ pygments_lang_class = true
 [project.markdown_extensions.pymdownx.inlinehilite]
 [project.markdown_extensions.pymdownx.snippets]
 [project.markdown_extensions.pymdownx.superfences]
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
 [project.markdown_extensions.footnotes]
 [project.markdown_extensions.pymdownx.caret]
 [project.markdown_extensions.pymdownx.keys]

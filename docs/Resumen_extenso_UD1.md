@@ -240,7 +240,7 @@ La **Alianza Mundial para el Desarrollo Sostenible (AMDS)** promueve la colabora
 
 ### 5.1 Obligaciones legales
 
-La **Ley de Información No Financiera (1/2018)** obliga a presentar indicadores y políticas de gestión en: **ambientales, sociales, derechos humanos, corrupción y soborno, y sociedad**.
+La **Ley de Información No Financiera (11/2018)** obliga a presentar indicadores y políticas de gestión en: **ambientales, sociales, derechos humanos, corrupción y soborno, y sociedad**.
 
 ### 5.2 Costes del incumplimiento
 
@@ -342,7 +342,7 @@ Buscan **estandarizar los informes no financieros** y reemplazar la práctica de
 
 ### 6.3 Rendición de cuentas
 
-La **Ley 1/2018** obliga a presentar indicadores en: ambientales, sociales, DDHH, corrupción/soborno y sociedad. Las empresas obligadas son las que superan determinados valores de **número medio de trabajadores**, **valor de activo** y **cifra de negocios**. Afecta de forma colateral a PYMEs proveedoras.
+La **Ley 11/2018** obliga a presentar indicadores en: ambientales, sociales, DDHH, corrupción/soborno y sociedad. Las empresas obligadas son las que superan determinados valores de **número medio de trabajadores**, **valor de activo** y **cifra de negocios**. Afecta de forma colateral a PYMEs proveedoras.
 
 El **RD 1514/2007** (Plan General de Contabilidad) recoge la obligación de presentar en la Memoria información económica sobre medio ambiente.
 
